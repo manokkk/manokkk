@@ -60,7 +60,7 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/manokkk/manokkk/output/space-shooter.gif" alt="Space shooter" />
+  <img src="https://raw.githubusercontent.com/manokkk/manokkk/main/space-shooter.gif" alt="Space shooter" />
 </p>
 
 ---
