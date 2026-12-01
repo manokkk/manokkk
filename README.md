@@ -53,9 +53,7 @@
     <img height="175em" src="https://github-readme-stats-ashy-nine-56.vercel.app/api/top-langs/?username=manokkk&langs_count=8&layout=compact&theme=radical&hide_border=true&border_radius=10" alt="Top Languages" />
   </a>
 </p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=manokkk&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Manokkk's GitHub Trophies" />
-</p>
+
 
 <p align="center">
   <img src="https://trophy.ryglcloud.net/?username=manokkk&theme=radical&no-frame=true&no-bg=true&margin-w=4&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C&cache_seconds=86400" alt="Manokkk's GitHub Trophies" />
