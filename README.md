@@ -45,12 +45,12 @@
 <p align="center">
   <img src="https://manokkk-streak-stats.vercel.app/?user=manokkk&theme=radical&hide_border=true&timezone=Asia%2FManila" alt="manokkk's GitHub Streak" width="52%" />
   <a href="https://github.com/manokkk">
-    <img height="185em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=manokkk&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="manokkk's GitHub Stats" />
+    <img height="185em" src="https://github-readme-stats-ashy-nine-56.vercel.app/api?username=manokkk&show_icons=true&include_all_commits=true&count_private=true&layout=compact&theme=radical&hide_border=true&border_radius=10" alt="manokkk's GitHub Stats" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/manokkk">
-    <img height="175em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=manokkk&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+    <img height="175em" src="https://github-readme-stats-ashy-nine-56.vercel.app/api/top-langs/?username=manokkk&langs_count=8&layout=compact&theme=radical&hide_border=true&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 <p align="center">
