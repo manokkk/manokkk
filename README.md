@@ -115,18 +115,3 @@
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" alt="Retro Alien" width="35" height="35" />
 </p>
 <p align="center"><em>End of terminal line.</em></p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manokkk&theme=dracula" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=manokkk&theme=dracula&utcOffset=8" width="49%" />
-</p>
-
-
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=manokkk&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=5&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C&cache_seconds=86400" alt="Manokkk's GitHub Trophies" />
-</p>
-
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manokkk&bg_color=141321&color=FE428E&line=FE428E&point=A9FEF7&area=true&area_color=9333EA&hide_border=true" alt="Manokkk's Activity Graph" width="95%" />
-</p>
