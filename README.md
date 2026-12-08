@@ -43,7 +43,7 @@
 ## 📊 GitHub Stats & Trophies
 
 <p align="center">
-  <img src="https://manokkk-streak-stats.vercel.app/?user=manokkk&theme=radical&hide_border=true&timezone=Asia%2FManila" alt="manokkk's GitHub Streak" width="52%" />
+  <img src="https://manokkk-streak-stats.vercel.app/?user=manokkk&theme=radical&hide_border=true&timezone=Asia%2FManila&v=2" alt="manokkk's GitHub Streak" width="52%" />
   <a href="https://github.com/manokkk">
     <img height="185em" src="https://github-readme-stats-ashy-nine-56.vercel.app/api?username=manokkk&show_icons=true&include_all_commits=true&count_private=true&layout=compact&theme=radical&hide_border=true&border_radius=10" alt="manokkk's GitHub Stats" />
   </a>
